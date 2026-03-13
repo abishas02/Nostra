@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--HEADER SECTION-->
+    <header class="header-fixed">
+        <div class="top-bar" id="top-bar">
+            <p>Sign Up and <b>GET 20% OFF</b> for your first Order</p>
+            <span class="close-btn" id="close-top-bar">&times;</span>
+        </div>
+
+        <nav class="navbar">
+            <div class="navbar-container">
+                <h1 class="nav-brand">Nostra</h1>
+
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#new-arrival">New Arrival</a></li>
+                    <li><a href="#most-wanted">Most Wanted</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--COLLECTIONS SECTION-->
+    <main class="collections-page">
+        <div class="collections-container">
+            <h1>Our Collections</h1>
+            <aside class="filter-sidebar">
+                <h2 class="bar-title">Filter by</h2>
+                <div class="filter-group">
+                    <h3>Ocassion</h3>
+                    <label class="check-container">Summer
+                        <input type="checkbox" name="summer" class="ocassion-check">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="check-container">Party
+                        <input type="checkbox" name="party" class="ocassion-check">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="check-container">Beach
+                        <input type="checkbox" name="beach" class="ocassion-check">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+                <div class="filter-group">
+                    <h3>Colors</h3>
+                    <label class="check-container">Red
+                        <input type="checkbox" name="red" class="color-check">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="check-container">Blue
+                        <input type="checkbox" name="blue" class="color-check">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="check-container">White
+                        <input type="checkbox" name="white" class="color-check">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="check-container">Green
+                        <input type="checkbox" name="green" class="color-check">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Arrivals</h3>
+                    <label class="check-container">New
+                        <input type="checkbox" name="new" class="arrival-check">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="check-container">Old
+                        <input type="checkbox" name="old" class="arrival-check">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+            </aside>
+
+            <section class="prod-area">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search..." id="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <div class="prod-grid" id="prod-grid">
+                    <div class="collection-card " data-ocassion="summer">
+                        <div class="card-image">
+                            <img src="./image/c1.jpg" alt="Arrival 1">
+                        </div>
+                        <h3>Floral summer shirt</h3>
+                        <p class="price">₹220</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="summer ">
+                        <div class="card-image">
+                            <img src="./image/c2.jpg" alt="Arrival 2">
+                        </div>
+                        <h3>Summer green shirt</h3>
+                        <p class="price">₹260</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="party">
+                        <div class="card-image">
+                            <img src="./image/c3.jpg" alt="Arrival 3">
+                        </div>
+                        <h3>Party Floral shirt</h3>
+                        <p class="price">₹399</p>
+                    </div>
+                    <div class="collection-card ">
+                        <div class="card-image">
+                            <img src="./image/c4.jpg" alt="Arrival 4">
+                        </div>
+                        <h3>Floral shirt</h3>
+                        <p class="price">₹299</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="beach">
+                        <div class="card-image">
+                            <img src="./image/c5.jpg" alt="Arrival 5">
+                        </div>
+                        <h3>Beach shirt</h3>
+                        <p class="price">₹210</p>
+                    </div>
+                    <div class="collection-card" data-ocassion="party">
+                        <div class="card-image">
+                            <img src="./image/c6.jpg" alt="Arrival 6">
+                        </div>
+                        <h3>Party Red shirt</h3>
+                        <p class="price">₹420</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="beach">
+                        <div class="card-image">
+                            <img src="./image/c7.png" alt="Arrival 7">
+                        </div>
+                        <h3>White formal shirt</h3>
+                        <p class="price">₹520</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="summer">
+                        <div class="card-image">
+                            <img src="./image/c8.png" alt="Arrival 8">
+                        </div>
+                        <h3>White t-shirt </h3>
+                        <p class="price">₹220</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="summer">
+                        <div class="card-image">
+                            <img src="./image/c9.png" alt="Arrival 9">
+                        </div>
+                        <h3> Black t-shirt</h3>
+                        <p class="price">₹250</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="beach">
+                        <div class="card-image">
+                            <img src="./image/c10.png" alt="Arrival 10">
+                        </div>
+                        <h3> Casual shirt</h3>
+                        <p class="price">₹250</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="party">
+                        <div class="card-image">
+                            <img src="./image/c11.png" alt="Arrival 11">
+                        </div>
+                        <h3> Coat-suit shirt</h3>
+                        <p class="price">₹560</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="beach">
+                        <div class="card-image">
+                            <img src="./image/c12.png" alt="Arrival 12">
+                        </div>
+                        <h3> Baggy shirt</h3>
+                        <p class="price">₹460</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="party">
+                        <div class="card-image">
+                            <img src="./image/c13.png" alt="Arrival 13">
+                        </div>
+                        <h3> Office wear</h3>
+                        <p class="price">₹360</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="beach">
+                        <div class="card-image">
+                            <img src="./image/c14.png" alt="Arrival 14">
+                        </div>
+                        <h3> Designed t-shirt</h3>
+                        <p class="price">₹420</p>
+                    </div>
+                    <div class="collection-card " data-ocassion="party">
+                        <div class="card-image">
+                            <img src="./image/c15.png" alt="Arrival 15">
+                        </div>
+                        <h3> Lygra shirt</h3>
+                        <p class="price">₹580</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!--NEWSLETTER SECTION-->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <h2 class="newsletter-title">Join our News Letter</h2>
+            <p class="newsletter-desc">Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required class="newsletter-input">
+                <button type="submit" class="newsletter-btn">
+                    Subscribe <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!--FOOTER SECTION-->
+    <footer class="footer">
+        <div class="footer-container">
+            <h1 class="footer-logo">Nostra</h1>
+            <p class="footer-desc">
+                Empowering your personal style with curated collections and premium quality. Join the Nostra community
+                for a timeless shopping experience.The ultimate destination for style enthusiasts.
+
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+
+            <p class="footer-copyright">@ 2026 Nostra.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+<script>
+    const revealCards = () => {
+        const cards = document.querySelectorAll('.collection-card');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('reveal');
+                    }, index * 100);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        cards.forEach(card => observer.observe(card));
+    };
+
+    const setupSearch = () => {
+        const search = document.getElementById('search-input');
+        const cards = document.querySelectorAll('.collection-card');
+        const grid = document.getElementById('prod-grid');
+
+        if (search) {
+            search.addEventListener('keyup', (e) => {
+                const term = e.target.value.toLowerCase();
+                let visibleCount = 0;
+
+                cards.forEach(card => {
+                    const title = card.querySelector('h3').textContent.toLowerCase();
+                    if (title.includes(term)) {
+                        card.style.display = "block";
+                        visibleCount++;
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
+
+                const noResults = document.getElementById('no-results');
+                if (visibleCount === 0) {
+                    if (!noResults) {
+                        const msg = document.createElement('p');
+                        msg.id = 'no-results';
+                        msg.style.cssText = "grid-column: 1/-1; text-align: center; padding: 40px; color: #666;";
+                        msg.textContent = "No products match your search.";
+                        grid.appendChild(msg);
+                    }
+                } else if (noResults) {
+                    noResults.remove();
+                }
+            });
+        }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+        revealCards();
+        setupSearch();
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const checkboxes = document.querySelectorAll('.ocassion-check');
+        const cards = document.querySelectorAll('.collection-card');
+
+        const filterProducts = () => {
+            const checkedOccasions = Array.from(checkboxes)
+                .filter(box => box.checked)
+                .map(box => box.name.toLowerCase());
+
+            cards.forEach(card => {
+                const rawOccasion = card.getAttribute('data-ocassion') || "";
+                const cardOccasion = rawOccasion.toLowerCase();
+
+                if (checkedOccasions.length === 0 || checkedOccasions.includes(cardOccasion)) {
+                    card.style.display = "block";
+                    setTimeout(() => card.style.opacity = "1", 10);
+                } else {
+                    card.style.display = "none";
+                    card.style.opacity = "0";
+                }
+            });
+        };
+
+        checkboxes.forEach(box => {
+            box.addEventListener('change', filterProducts);
+        });
+    });
+</script>
